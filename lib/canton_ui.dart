@@ -4,7 +4,6 @@ library canton_ui;
 
 // Packages
 export 'package:flutter/material.dart';
-export 'package:flutter_feather_icons/flutter_feather_icons.dart';
 export 'package:page_transition/page_transition.dart';
 export 'package:flutter_spinkit/flutter_spinkit.dart';
 export 'package:flutter_svg/flutter_svg.dart';
